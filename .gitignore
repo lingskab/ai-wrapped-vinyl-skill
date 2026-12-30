@@ -1,0 +1,10 @@
+# 忽略用户本地生成的真实数据与报告成品，防止误提交个人隐私
+*stats*.json
+report_data.json
+*-report.html
+demo-*.html
+*.png
+*.jpg
+!assets/preview-banner.png
+.DS_Store
+__pycache__/
