@@ -64,3 +64,9 @@ python3 scripts/collect_ai_usage.py --year 2026 --out my-stats.json
 ```
 
 如果这份黑胶报告让你笑了，欢迎点一个 **Star ⭐**，或者在 Issue / 社交平台晒出你的封盘存根！
+
+---
+
+### Credits
+
+Crafted by [@lingskab](https://github.com/lingskab) · Inspired by **COMO**

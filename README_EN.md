@@ -56,3 +56,9 @@ python3 scripts/collect_ai_usage.py --year 2026 --out my-stats.json
 ```
 
 If this made you smile, drop a **Star ⭐** and share your final ticket stub!
+
+---
+
+### Credits
+
+Crafted by [@lingskab](https://github.com/lingskab) · Inspired by **COMO**
